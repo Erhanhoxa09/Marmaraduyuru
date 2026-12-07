@@ -439,7 +439,13 @@
       "link": "http://etkinlik.marmara.edu.tr/mces-2020"
     }
   ],
-  "bursofisi.marmara.edu.tr": [],
+  "bursofisi.marmara.edu.tr": [
+    {
+      "baslik": "Milli Eğitim Bakanlığı 1416 Programı Burs Başvuruları",
+      "tarih": "07.12.2026",
+      "link": "https://bursofisi.marmara.edu.tr/notice/milli-egitim-bakanligi-1416-programi-burs-basvurulari"
+    }
+  ],
   "bidb.marmara.edu.tr": [
     {
       "baslik": "Kurumsal PDF Dönüşüm Aracı \"UlakPDF\" Üniversitemizde Kullanıma Sunuldu",
@@ -1435,6 +1441,11 @@
   ],
   "kariyermerkezi.marmara.edu.tr": [
     {
+      "baslik": "Kariyer Merkezi - Burda Bebek Etkinlik Duyurusu",
+      "tarih": "07.12.2026",
+      "link": "https://kariyermerkezi.marmara.edu.tr/notice/kariyer-merkezi-burda-bebek-etkinlik-duyurusu"
+    },
+    {
       "baslik": "Coca-Cola Firmasının Engineer Your Path Programı İçin Başvurular Başladı",
       "tarih": "04.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/coca-cola-firmasinin-engineer-your-path-programi-icin-basvurular-basladi"
@@ -1503,11 +1514,6 @@
       "baslik": "Women in Energy Days",
       "tarih": "24.11.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/women-in-energy-days"
-    },
-    {
-      "baslik": "13. İnovasyon Yarışması Başvuru",
-      "tarih": "24.11.2026",
-      "link": "https://kariyermerkezi.marmara.edu.tr/notice/13-inovasyon-yarismasi-basvuru"
     }
   ],
   "kalite.marmara.edu.tr": [
