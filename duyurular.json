@@ -439,13 +439,7 @@
       "link": "https://avrupa.marmara.edu.tr/notice/bm-75-donem-genel-kurul-baskanligina-buyukelci-volkan-bozkir-secilmistir"
     }
   ],
-  "bursofisi.marmara.edu.tr": [
-    {
-      "baslik": "Milli Eğitim Bakanlığı 1416 Programı Burs Başvuruları",
-      "tarih": "07.12.2026",
-      "link": "https://bursofisi.marmara.edu.tr/notice/milli-egitim-bakanligi-1416-programi-burs-basvurulari"
-    }
-  ],
+  "bursofisi.marmara.edu.tr": [],
   "bidb.marmara.edu.tr": [
     {
       "baslik": "Kurumsal PDF Dönüşüm Aracı \"UlakPDF\" Üniversitemizde Kullanıma Sunuldu",
@@ -1441,6 +1435,16 @@
   ],
   "kariyermerkezi.marmara.edu.tr": [
     {
+      "baslik": "TimCo Dış Ticaret Firmasının İş İlanı",
+      "tarih": "23.12.2026",
+      "link": "https://kariyermerkezi.marmara.edu.tr/notice/timco-dis-ticaret-firmasinin-is-ilani"
+    },
+    {
+      "baslik": "Zheytin İş İlanı",
+      "tarih": "23.12.2026",
+      "link": "https://kariyermerkezi.marmara.edu.tr/notice/zheytin-is-ilani"
+    },
+    {
       "baslik": "T.C. Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
       "tarih": "22.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/tc-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani-1"
@@ -1504,16 +1508,6 @@
       "baslik": "Yıldız Teknik Üniversitesi Ev Sahipliğinde Yapılacak Ceo Zirvesi Duyurusu",
       "tarih": "04.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu"
-    },
-    {
-      "baslik": "Milli Eğitim Bakanlığı 2026 Yılı 1416 Burs Başvuruları Açılmıştır",
-      "tarih": "04.12.2026",
-      "link": "https://kariyermerkezi.marmara.edu.tr/notice/milli-egitim-bakanligi-2026-yili-1416-burs-basvurulari-acilmistir"
-    },
-    {
-      "baslik": "Sabancı Üni. Bilişim Günleri 2026 Etkinlik Duyurusu",
-      "tarih": "02.12.2026",
-      "link": "https://kariyermerkezi.marmara.edu.tr/notice/sabanci-uni-bilisim-gunleri-2026-etkinlik-duyurusu"
     }
   ],
   "kalite.marmara.edu.tr": [
