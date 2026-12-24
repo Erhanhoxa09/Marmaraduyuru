@@ -447,11 +447,6 @@
       "link": "https://bidb.marmara.edu.tr/notice/kurumsal-pdf-donusum-araci-ulakpdf-universitemizde-kullanima-sunuldu"
     },
     {
-      "baslik": "Microsoft 365 Lisanslama ve Kullanım Değişikliği Hakkında",
-      "tarih": "11.03.2026",
-      "link": "https://bidb.marmara.edu.tr/notice/microsoft-365-lisanslama-ve-kullanim-degisikligi-hakkinda"
-    },
-    {
       "baslik": "ISO/IEC 27001:2022 Bilgi Güvenliği Yönetim Sertifikası yenilenmiştir.",
       "tarih": "14.01.2026",
       "link": "https://bidb.marmara.edu.tr/notice/isoiec-270012022-bilgi-guvenligi-yonetim-sertifikasi-yenilenmistir"
@@ -470,11 +465,6 @@
       "baslik": "ISO/IEC 27001:2022 Bilgi Güvenliği Yönetim Sistemi Sertifikası yenilendi!",
       "tarih": "30.12.2024",
       "link": "https://bidb.marmara.edu.tr/notice/isoiec-270012022-bilgi-guvenligi-yonetim-sistemi-sertifikasi-yenilendi"
-    },
-    {
-      "baslik": "Microsoft 365 Lisanslarında Yapılacak Değişiklikler Hakkında Duyuru",
-      "tarih": "26.12.2024",
-      "link": "https://bidb.marmara.edu.tr/notice/microsoft-365-lisanslarinda-yapilacak-degisiklikler-hakkinda-duyuru"
     },
     {
       "baslik": "E-posta Hizmeti Hakkında",
@@ -515,6 +505,16 @@
       "baslik": "Engelsiz Bilişim 2023 Ödülleri Sahiplerini Buldu",
       "tarih": "05.10.2023",
       "link": "https://bidb.marmara.edu.tr/notice/engelsiz-bilisim-2023-odulleri-sahiplerini-buldu"
+    },
+    {
+      "baslik": "Destek Uygulaması Yapı İşleri Bakım Onarım Modülü Devreye Alındı.",
+      "tarih": "13.06.2022",
+      "link": "https://bidb.marmara.edu.tr/notice/destek-uygulamasi-yapi-isleri-bakim-onarim-modulu-devreye-alindi"
+    },
+    {
+      "baslik": "Yeni Marmara Mobil Devreye Alındı.",
+      "tarih": "25.05.2022",
+      "link": "https://bidb.marmara.edu.tr/notice/yeni-marmara-mobil-devreye-alindi"
     }
   ],
   "dbb.marmara.edu.tr": [
@@ -1435,6 +1435,11 @@
   ],
   "kariyermerkezi.marmara.edu.tr": [
     {
+      "baslik": "Unilever Türkiye Firmasının İş İlanı Duyurusu",
+      "tarih": "24.12.2026",
+      "link": "https://kariyermerkezi.marmara.edu.tr/notice/unilever-turkiye-firmasinin-is-ilani-duyurusu"
+    },
+    {
       "baslik": "TimCo Dış Ticaret Firmasının İş İlanı",
       "tarih": "23.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/timco-dis-ticaret-firmasinin-is-ilani"
@@ -1503,11 +1508,6 @@
       "baslik": "Yapı Kredi Direkt Satış Yetkilisi Program Başvuruları Başladı",
       "tarih": "04.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/yapi-kredi-direkt-satis-yetkilisi-program-basvurulari-basladi"
-    },
-    {
-      "baslik": "Yıldız Teknik Üniversitesi Ev Sahipliğinde Yapılacak Ceo Zirvesi Duyurusu",
-      "tarih": "04.12.2026",
-      "link": "https://kariyermerkezi.marmara.edu.tr/notice/yildiz-teknik-universitesi-ev-sahipliginde-yapilacak-ceo-zirvesi-duyurusu"
     }
   ],
   "kalite.marmara.edu.tr": [
