@@ -439,7 +439,13 @@
       "link": "https://avrupa.marmara.edu.tr/notice/bm-75-donem-genel-kurul-baskanligina-buyukelci-volkan-bozkir-secilmistir"
     }
   ],
-  "bursofisi.marmara.edu.tr": [],
+  "bursofisi.marmara.edu.tr": [
+    {
+      "baslik": "Marmara Belediyeler Birliği Lisansüstü Tez Desteği Programı",
+      "tarih": "28.12.2026",
+      "link": "https://bursofisi.marmara.edu.tr/notice/marmara-belediyeler-birligi-lisansustu-tez-destegi-programi"
+    }
+  ],
   "bidb.marmara.edu.tr": [
     {
       "baslik": "Kurumsal PDF Dönüşüm Aracı \"UlakPDF\" Üniversitemizde Kullanıma Sunuldu",
@@ -1435,6 +1441,11 @@
   ],
   "kariyermerkezi.marmara.edu.tr": [
     {
+      "baslik": "Türkiye Disleksi Vakfı (TÜDİV) | Gönüllü Stajyer Duyurusu: Kurumsal İletişim, Etkinlik ve Topluluk Ekipleri",
+      "tarih": "28.12.2026",
+      "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkiye-disleksi-vakfi-tudiv-gonullu-stajyer-duyurusu-kurumsal-iletisim-etkinlik-ve-topluluk-ekipleri"
+    },
+    {
       "baslik": "DAL Teknik Makina Firmasının İş İlanı Duyurusu",
       "tarih": "25.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/dal-teknik-makina-firmasinin-is-ilani-duyurusu"
@@ -1503,11 +1514,6 @@
       "baslik": "Turkcell Yarının Teknoloji Liderleri Yarışması",
       "tarih": "14.12.2026",
       "link": "https://kariyermerkezi.marmara.edu.tr/notice/turkcell-yarinin-teknoloji-liderleri-yarismasi"
-    },
-    {
-      "baslik": "Kariyer Merkezi - Burda Bebek Etkinlik Duyurusu",
-      "tarih": "07.12.2026",
-      "link": "https://kariyermerkezi.marmara.edu.tr/notice/kariyer-merkezi-burda-bebek-etkinlik-duyurusu"
     }
   ],
   "kalite.marmara.edu.tr": [
@@ -3210,6 +3216,11 @@
   ],
   "teknoloji.marmara.edu.tr": [
     {
+      "baslik": "2026–2027 Güz Yarıyılı Ortak Dersler Final ve Bütünleme Sınavları Duyurusu",
+      "tarih": "28.12.2026",
+      "link": "https://teknoloji.marmara.edu.tr/notice/2026-2027-guz-yariyili-ortak-dersler-final-ve-butunleme-sinavlari-duyurusu"
+    },
+    {
       "baslik": "Fakültemiz İleri ve Sürdürülebilir İmalatta Küresel Araştırma Ağının Kurucu Üyesi Oldu",
       "tarih": "11.12.2026",
       "link": "https://teknoloji.marmara.edu.tr/notice/fakultemiz-ileri-ve-surdurulebilir-imalatta-kuresel-arastirma-aginin-kurucu-uyesi-oldu"
@@ -3278,11 +3289,6 @@
       "baslik": "2026-2027 Eğitim-Öğretim Yılı Güz Yarıyılı Marmara Üniversitesi Teknoloji Fakültesi Sektör Kampüste İş Birliği Protokolü Kapsamında Açılan Dersler Hakkında Duyuru",
       "tarih": "18.09.2026",
       "link": "https://teknoloji.marmara.edu.tr/notice/2026-2027-egitim-ogretim-yili-guz-yariyili-marmara-universitesi-teknoloji-fakultesi-sektor-kampuste-is-birligi-protokolu-kapsaminda-acilan-dersler-hakkinda-duyuru"
-    },
-    {
-      "baslik": "2026–2027 Zorunlu Yabancı Dil Muafiyet Sınavı Duyurusu",
-      "tarih": "16.09.2026",
-      "link": "https://teknoloji.marmara.edu.tr/notice/2026-2027-zorunlu-yabanci-dil-muafiyet-sinavi-duyurusu"
     }
   ],
   "tef.marmara.edu.tr": [
@@ -4550,6 +4556,11 @@
   ],
   "ikf.marmara.edu.tr": [
     {
+      "baslik": "TEBRİK / Prof.Dr. Ebru Çağlayan Akay",
+      "tarih": "28.12.2026",
+      "link": "https://ikf.marmara.edu.tr/notice/tebrik-profdr-ebru-caglayan-akay-2"
+    },
+    {
       "baslik": "Ulusal Staj Programı Başvuru Süresinin Uzatılması Hk.",
       "tarih": "21.12.2026",
       "link": "https://ikf.marmara.edu.tr/notice/ulusal-staj-programi-basvuru-suresinin-uzatilmasi-hk"
@@ -4618,11 +4629,6 @@
       "baslik": "Yemek Bursu Hk.",
       "tarih": "22.09.2026",
       "link": "https://ikf.marmara.edu.tr/notice/yemek-bursu-hk-2"
-    },
-    {
-      "baslik": "Zorunlu Yabancı Dil Dersi Hk.",
-      "tarih": "21.09.2026",
-      "link": "https://ikf.marmara.edu.tr/notice/zorunlu-yabanci-dil-dersi-hk"
     }
   ],
   "imidb.marmara.edu.tr": [
